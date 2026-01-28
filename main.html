@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Add New Song</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="page-wrapper">
+    <header class="page-header">
+      <h1>Add New Song</h1>
+      <p>Enter song details and lyrics</p>
+    </header>
+
+    <div class="two-column-layout">
+
+      <!-- LEFT: Song metadata -->
+      <aside class="metadata-column">
+        <h2>Song Information</h2>
+
+        <form id="song-form" class="song-form">
+          <div class="form-group">
+            <label for="title">Song Title</label>
+            <input 
+              type="text" 
+              id="title" 
+              name="title" 
+              placeholder="Song title" 
+              required
+              autocomplete="off"
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+              <option value="" disabled selected>Select category</option>
+              <option value="Only Believe">Only Believe</option>
+              <option value="Bethel">Bethel</option>
+              <option value="Local">Local</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="Language">Language</label>
+            <select id="language" name="language" required>
+              <option value="" disabled selected>Select language</option>
+              <option value="English">English</option>
+              <option value="Ewe">Ewe</option>
+              <option value="Ga">Ga</option>
+              <option value="Ada">Ada</option>
+              <option value="Twi">Twi</option>
+            </select>
+          </div>
+
+          <button type="submit" class="btn-save">
+            Save Song
+          </button>
+        </form>
+
+      </aside>
+
+      <!-- RIGHT: Lyrics editor -->
+      <main class="lyrics-column">
+        <h2>Lyrics</h2>
+
+        <div class="lyrics-sections">
+          <div class="form-group">
+            <label for="verse1">Verse 1</label>
+            <textarea id="verse1" name="verse1" rows="6" placeholder="First verse..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="chorus">Chorus</label>
+            <textarea id="chorus" name="chorus" rows="7" placeholder="Chorus / hook..."></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="verse2">Verse 2</label>
+            <textarea id="verse2" name="verse2" rows="6" placeholder="Second verse... (optional)"></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="bridge">Bridge / Pre-Chorus / Outro</label>
+            <textarea id="bridge" name="bridge" rows="5" placeholder="Bridge or final section..."></textarea>
+          </div>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+</body>
+</html>
